@@ -17,7 +17,7 @@ public class Bot extends TelegramLongPollingBot {
 
     @Override
     public String getBotToken() {
-        return "7715127668:AAHAofuoR1-ps1_Go1EDqZ0jQ0EX30o9XNo";
+        return null;
     }
 
     @Override
